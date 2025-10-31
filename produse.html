@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    <title>Produse</title>
+
+    <link href="css/bootstrap.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/camera.css" />
+    <link rel="stylesheet" href="css/owl-carousel.css" />
+    <link rel="stylesheet" href="css/jquery.fancybox.css" />
+    <link rel="stylesheet" href="css/search.css" />
+    <link rel="stylesheet" href="css/pop-up.css" />
+
+    <script src="js/jquery.js"></script>
+    <script src="js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="js/device.min.js"></script>
+
+    <style>
+      /* --- PRODUCT STYLING --- */
+      /* --- PRODUCT STYLING --- */
+      .product-card {
+        border: 1px solid #eee;
+        border-radius: 12px;
+        padding: 25px;
+        background: #fff;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.3s ease;
+        cursor: pointer;
+        margin-bottom: 50px;
+        text-align: center;
+      }
+
+      .product-card:hover {
+        transform: translateY(-6px);
+      }
+
+      /* Image container */
+      .product-images {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      /* Product images */
+      .product-images img {
+        width: 70%;
+        max-width: 850px;
+        height: auto;
+        object-fit: cover;
+        border-radius: 12px;
+        transition: transform 0.3s ease;
+      }
+
+      /* Slight zoom effect on hover */
+      .product-card:hover img {
+        transform: scale(1.05);
+      }
+
+      /* Overlay text (hidden by default) */
+      .product-description {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 70%;
+        max-width: 850px;
+        height: 100%;
+        background: rgba(255, 255, 255, 0.95);
+        color: #222;
+        opacity: 0;
+        visibility: hidden;
+        border-radius: 12px;
+        padding: 35px 25px;
+        transition: opacity 0.4s ease, visibility 0.4s ease;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+
+      /* Show overlay on hover */
+      .product-card:hover .product-description {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      /* Typography inside overlay */
+      .product-description h4 {
+        font-size: 1.6rem;
+        margin-bottom: 18px;
+        font-weight: 600;
+        color: #111;
+      }
+
+      .product-description p {
+        font-size: 1.1rem;
+        color: #444;
+        margin-bottom: 20px;
+        line-height: 1.6;
+      }
+
+      .price {
+        font-weight: bold;
+        font-size: 1.4rem;
+        color: #007bff;
+        margin-bottom: 10px;
+      }
+
+      .small {
+        font-size: 1rem;
+        color: #666;
+      }
+
+      /* Container alignment */
+      .product-wrapper {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+      }
+
+      .product-card-container {
+        width: 100%;
+        max-width: 950px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+  ﻿
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-71485015-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+<!--========================================================
+                            HEADER
+  =========================================================-->
+    <header>  
+      <div id="stuck_container" class="stuck_container">
+        
+          <div class="container">             
+
+			 <nav class="navbar navbar-default navbar-static-top ">
+
+            <div class="navbar-left">  
+
+              <ul class="nav navbar-nav sf-menu index-menu" data-type="navbar">
+				<li>
+					<img src="images/logo.png"/>
+				</li>
+                <li>
+                  <a href="index.html">acasa</a>
+                  
+                </li>
+
+                <li class="dropdown">
+                  <a href="cum_functioneaza.php">ScanStart</a>
+					<ul class="dropdown-menu">
+                    <li>
+                      <a href="cum_functioneaza.php">Cum functionează?</a>
+                    </li>
+                    <li>
+                      <a href="functionalitati.php">Funcționalități</a>
+                       
+                    </li>
+                    <li>
+                      <a href="avantaje.php">Avantaje</a>
+                    </li>
+					<li>
+						<a href="versiuni.php">Versiuni</a>
+					</li>
+					<li>
+						<a href="faq.php">întrebări frecvente</a>
+					</li>
+                  </ul>				  
+                </li>
+                <li class="dropdown">
+                  <a  href="servicii.php">Servicii</a>
+                  <ul class="dropdown-menu-servicii">
+                    <li >
+                      <a href="servicii.php" >Servicii</a>
+                    </li>
+                    <li>
+                      <a href="forHotels.php"> ScanStart for Hotels </a>
+                    </li>
+                    <li>
+                      <a href="adBlocker.php">ScanStart AdBlocker</a>
+                    </li>
+                    <li>
+                      <a href="support.php">Suport tehnic</a>
+                    </li>
+                    <li>
+                      <a href="appManagement.php">App Management</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="tarife.php">Tarife</a>
+                </li>
+                
+                <li>
+                  <a href="contact.php">Contact</a>
+                </li>
+              </ul>                           
+            </div>
+          </div>
+          </nav>
+        
+      </div>  
+      </header>
+
+      <main>
+        <section class="well well2">
+          <div class="container">
+            <h3 class="text-center" style="margin-bottom: 45px">
+              Cititoare & Integrări — Ofertă
+            </h3>
+
+            <!-- Product 1 -->
+            <div class="product-wrapper">
+              <div class="product-card-container">
+                <div class="product-card">
+                  <div class="product-images">
+                    <img src="/images/cititor1.png" alt="Cititor Axagon" />
+                  </div>
+
+                  <div class="product-description">
+                    <h4>Cititor Axagon + ID Plug Manager</h4>
+                    <p>
+                      Compact Desktop Smart Card / ID Card Reader AXAGON
+                      CRE-SM3T FlatReader cu interfata USB 480 Mbps. Cititorul
+                      este deosebit de potrivit pentru citirea cartilor de
+                      identitate nationale si poate fi utilizat cu computere
+                      echipate cu un port USB. Conectorul USB-A utilizat pe
+                      scara larga asigura compatibilitatea atat cu computerele
+                      noi, cat si cu cele mai vechi.
+                    </p>
+                    <div class="price">50 €</div>
+                    <div class="small">
+                      * Optional Tastatură numerică (+20 €)
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-wrapper">
+              <div class="product-card-container">
+                <div class="product-card">
+                  <div class="product-images">
+                    <img src="/images/cititor2.png" alt="Cititor Thales" />
+                  </div>
+
+                  <div class="product-description">
+                    <h4>Cititor Thales Gemalto CT700 + ID Plug Manager</h4>
+                    <p>
+                      Thales Gemalto IDBridge CT700 – noul cititor 2 in 1 de
+                      carduri sanatate si carti noi electronice de identitate cu
+                      cip contact din UE, proiect in curs de implementare si in
+                      Romania (CEI) Impreuna cu noua carte de identitate
+                      nationala cu cip va permite autentificarea securizata de
+                      pe orice PC în sistemele informatice ale administraţiei
+                      publice stabilite prin hotărâre a Guvernului precum şi
+                      precum şi posibilitatea utilizarii pentru semnatura
+                      electronica.
+                    </p>
+                    <div class="price">180 €</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-wrapper">
+              <div class="product-card-container">
+                <div class="product-card">
+                  <div class="product-images">
+                    <img src="/images/cititor1.png" alt="Cititor Axagon" />
+                    <img src="/images/app1.png" alt="Aplicație ScanStart" />
+                  </div>
+
+                  <div class="product-description">
+                    <h4>Cititor Axagon + ScanStart (Notariat)</h4>
+                    <p>
+                      Compact Desktop Smart Card / ID Card Reader AXAGON
+                      CRE-SM3T FlatReader cu interfata USB 480 Mbps. Cititorul
+                      este deosebit de potrivit pentru citirea cartilor de
+                      identitate nationale si poate fi utilizat cu computere
+                      echipate cu un port USB. Conectorul USB-A utilizat pe
+                      scara larga asigura compatibilitatea atat cu computerele
+                      noi, cat si cu cele mai vechi. + Integration with the
+                      ScanStart application for notary services.
+                    </p>
+                    <div class="price">200 €</div>
+                    <div class="small">
+                      * Optional Tastatură numerică (+20 €)
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-wrapper">
+              <div class="product-card-container">
+                <div class="product-card">
+                  <div class="product-images">
+                    <img src="/images/cititor2.png" alt="Cititor Thales" />
+                    <img src="/images/app1.png" alt="Aplicație ScanStart" />
+                  </div>
+
+                  <div class="product-description">
+                    <h4>Cititor Thales + ScanStart (Notariat)</h4>
+                    <p>
+                      Thales Gemalto IDBridge CT700 – noul cititor 2 in 1 de
+                      carduri sanatate si carti noi electronice de identitate cu
+                      cip contact din UE, proiect in curs de implementare si in
+                      Romania (CEI) Impreuna cu noua carte de identitate
+                      nationala cu cip va permite autentificarea securizata de
+                      pe orice PC în sistemele informatice ale administraţiei
+                      publice stabilite prin hotărâre a Guvernului precum şi
+                      precum şi posibilitatea utilizarii pentru semnatura
+                      electronica.+ Integration with the ScanStart application
+                      for notary services.
+                    </p>
+                    <div class="price">350 €</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-wrapper">
+              <div class="product-card-container">
+                <div class="product-card">
+                  <div class="product-images">
+                    <img src="/images/scanner.png" alt="Scanner ARH" />
+                    <img src="/images/app1.png" alt="Aplicație ScanStart" />
+                  </div>
+
+                  <div class="product-description">
+                    <h4>Cititor ARH + ScanStart (Notariat)</h4>
+                    <p>
+                      This innovative scanner is ideal for mission-critical
+                      applications in security, border control, and commercial
+                      environments and it supports all documents worldwide. Its
+                      user-friendly design and rapid deployment ensure a smooth
+                      workflow.+ Integration with the ScanStart application for
+                      notary services.
+                    </p>
+                    <div class="price">2050 €</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-center small" style="margin-top: 25px">
+              Alte integrări la cerere — costuri stabilite în funcție de nevoie
+              și API-uri disponibile.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <section>
+          <div class="container">
+            <div class="row">
+              <div class="col-sm-1 col-xs-12 center767">
+                <img class="footer_logo" src="images/onlylogo.png" alt="" />
+              </div>
+              <div class="col-sm-11 col-xs-12 center767">
+                <p>
+                  © <span id="copyright-year"></span> SC ScanStart Hardware &
+                  Software SRL
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </footer>
+    </div>
+
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/tm-scripts.js"></script>
+  </body>
+</html>
